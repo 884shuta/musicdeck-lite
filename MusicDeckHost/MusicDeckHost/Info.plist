@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Wi-Fiで接続できない環境でも、Bluetooth LEでMacとiPhoneを接続して操作するために使用します。</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_musicdeck._tcp</string>
+	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>MusicDeck Lite connects to your iPhone over the local network for playback and Mac controls.</string>
+</dict>
+</plist>
