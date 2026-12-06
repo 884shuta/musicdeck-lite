@@ -1,6 +1,10 @@
 # MusicDeck Lite OSS
 
+![MusicDeck Lite OSS](MusicDeck.jpeg)
+
 iPhone を Mac の音楽リモコンとして使うアプリです。Apple Music と Spotify の再生・停止、選曲、シーク、音量調整、曲情報とアートワークの表示に対応します。Mac のアプリ起動枠を8つ設定でき、前面ウィンドウを全画面・最小化・左右半分に切り替えられます。
+
+公式サイト: https://884shuta.com/musicdeck/
 
 ## ビルドと接続
 
